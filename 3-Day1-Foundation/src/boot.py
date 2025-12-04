@@ -4,8 +4,8 @@ import network
 import time
 import ntptime
 
-SSID = 'aws'
-PASSWD = 'TESTSAMPLE'
+SSID = 'xxxxxx'
+PASSWD = 'yyyyyyy'
 
 MAX_RETRY = 10
 station = None
